@@ -7,3 +7,6 @@ class SimilarityChecker():
             return 0
 
         return int((1.0 - (len(a) - len(b)) / len(b)) * 60)
+
+    def get_alpha_score(self, a:str, b:str):
+        return 0
